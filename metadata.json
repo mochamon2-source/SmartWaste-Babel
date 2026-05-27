@@ -1,0 +1,8 @@
+{
+  "name": "SmartWaste Babel",
+  "description": "Website Sampah Pintar Babel",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
